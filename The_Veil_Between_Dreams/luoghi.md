@@ -4,6 +4,10 @@
 
 ![mappa_del_mondo](./immagini/world_map.jpeg)
 
+Mappa con i luoghi visitati e il percorso fatto finora (posizioni approssimative):
+
+![mappa_punti_di_interesse](./immagini/mappa_punti_di_interesse.jpeg)
+
 ## Regni
 
 ### Arathen
@@ -43,8 +47,17 @@ Locanda in una zona malfamata di Ordelis. Il proprietario aveva il cucchiaio con
 #### Bottega di Toren Malvek
 Il negozio del lampadaio [Toren Malvek](./personaggi.md#toren-malvek), in città (sessione 6). Sulla strada ci hanno assaliti i [mascherati dell'occhio](./personaggi.md#mascherati-dellocchio). Abbiamo trovato la porta aperta e la parte principale messa a soqquadro, rumori nel retro bottega, un [uomo morto](./personaggi.md#morto-della-bottega) con un marchio a forma di occhio sul petto e, su un tavolo, il [registro del negozio](./indizi.md#registro-della-bottega).
 
+#### Casa di Alaric Fenris
+Una casa normalissima, con una campanella alla porta come i negozi (sessione 7). Dentro, una piccola stanza con tantissimi scaffali pieni di libri e pergamene e un odore di muffa e di chiuso, come in una libreria molto vecchia. Ci abita lo studioso [Alaric Fenris](./personaggi.md#alaric-fenris). Ci siamo andati seguendo la direzione data dal locandiere della Rosa Dorata; non sappiamo con certezza se sia dentro Ordelis.
+
+#### Ufficio postale
+Ce l'hanno consigliato alla [Rosa Dorata](#rosa-dorata) per parlare con un corriere (sessione 7). Qui ci hanno detto di chi sono i tre [sigilli sulla lettera](./indizi.md#simboli-dei-corrieri): [Padgam](./personaggi.md#padgam), [Blar](./personaggi.md#blar) e [Airdil](./personaggi.md#airdil). Non sappiamo con certezza se sia dentro Ordelis.
+
 #### Ex villa dei Casamonica
 Casa di una delle nobili aratheniane, un'[attrice di teatro in declino](./personaggi.md#attrice-aratheniana). Qui abbiamo preso lo specchio del rituale (sessione 4).
+
+### Caerthalis
+Città (sulla mappa il castello a nord-est di Vaeroth). Citata da [Alaric Fenris](./personaggi.md#alaric-fenris): a sud c'è un [tempio](#tempio-a-sud-di-caerthalis) con il simbolo dell'occhio (sessione 7).
 
 ### Vaeroth
 Capitale dei nani. Ci potrebbe essere [Tharvian Othryndor](./personaggi.md#tharvian-othryndor). Compare anche nel [registro dei carichi](./indizi.md#registro-dei-carichi), nelle rotte di Jorin Blackhill e Tharon Swiftflow.
@@ -53,6 +66,9 @@ Capitale dei nani. Ci potrebbe essere [Tharvian Othryndor](./personaggi.md#tharv
 Città di provenienza di [Tavrin](./personaggi.md#tavrin-stonebell).
 
 ## Altri luoghi
+
+### Tempio a sud di Caerthalis
+Secondo [Alaric Fenris](./personaggi.md#alaric-fenris) è dove ha visto il simbolo dell'occhio (sessione 7). Non ci siamo ancora stati.
 
 ### Torre a nord di Ordelis
 Torre usata spesso dai mercanti. È la destinazione di [Derrin Vale](./personaggi.md#derrin-vale), che non ci è mai arrivato (sessione 3).

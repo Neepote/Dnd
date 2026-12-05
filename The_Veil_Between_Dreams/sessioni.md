@@ -311,7 +311,7 @@ Troviamo una lista di vendite, per alcune vendite di olio c'è un solo acquirent
 
 ## Sessione 7 — 05/12/2026
 
-> **In breve:** il mattino dopo Marco ha un fastidio al sedere, forse per aver toccato la scheggia; alla taverna ci aspetta Caelan. Mentiamo sul contenuto del pacco e lui ci fa bloccare dalle guardie, ma ci ingaggia comunque per trovare il mittente del pacco e di una lettera a un "Padre", che parla dell'uomo incappucciato e del trattato. Massimo prova a uccidere una guardia e viene steso; dopo la scena con Giacomo, Caelan lo cura per pietà.
+> **In breve:** il mattino dopo Marco ha un fastidio al sedere, forse per aver toccato la scheggia; alla taverna ci aspetta Caelan. Mentiamo sul contenuto del pacco e lui ci fa bloccare dalle guardie, ma ci ingaggia comunque per trovare il mittente del pacco e di una lettera a un "Padre", che parla dell'uomo incappucciato e del trattato. Massimo prova a uccidere una guardia e viene steso; dopo la scena con Giacomo, Caelan lo cura per pietà. Da Alaric Fenris scopriamo che il simbolo dell'occhio sta in un tempio a sud di Caerthalis, e alle poste identifichiamo i corrieri dei tre sigilli: Padgam, Blar e Airdil.
 
 ### Sabato 05/12/2026 22:17
 
@@ -354,3 +354,25 @@ Giacomo effettua un esame approfondito, girando la mano e muovendo le dita per s
 La diagnosi finale di Giacomo è un tumore maligno e terminale alle ovaie.
 
 Caelan guarda la scena inorridito e decide di curare Massimo per pietà.
+
+### Sabato 05/12/2026 23:56
+
+Decidiamo di andare verso [Alaric](./personaggi.md#alaric-fenris) (la direzione che ci aveva dato il locandiere), poi andremo da [Tavrin](./personaggi.md#tavrin-stonebell) per fargli domande sui timbri.
+
+Ci ritroviamo di fronte una casa normalissima, proviamo a bussare ma non risponde nessuno. Spingendo la porta si apre, e si sente una campanellina attaccata alla porta come quella dei negozi.
+Si sente un odore di muffa o comunque di chiuso, come in una libreria molto vecchia.
+Entrando, ci ritroviamo in una piccola stanza con tantissimi scaffali pieni di libri e pergamene. Giacomo nota un nano apparentemente molto concentrata a leggere qualcosa su un leggio in fondo alla stanza.
+Sentendo la voce di Giacomo si gira e si presenta, è Alaric.
+
+Dopo averlo convinto ad aiutarci ci ha detto di aver visto il [simbolo dell'occhio](./indizi.md#ciondolo-con-locchio-chiuso) a sud di [Caerthalis](./luoghi.md#caerthalis) in un [tempio](./luoghi.md#tempio-a-sud-di-caerthalis).
+Non ha mai visto invece il simbolo con l'incudine.
+
+### Domenica 06/12/2026 00:15
+
+Torniamo alla [taverna](./luoghi.md#rosa-dorata) per chiedere informazioni riguardo a Tavrin. Ci consigliano di andare in un [ufficio postale](./luoghi.md#ufficio-postale) per parlare con un corriere
+
+Alle poste ci dicono che probabilmente il terzo [sigillo](./indizi.md#simboli-dei-corrieri) è probabilmente quello di [Airdil](./personaggi.md#airdil) che di solito fa la tratta da Miravend a Vaeloria
+
+Il secondo dovrebbe essere di [Blar](./personaggi.md#blar), che fa la tratta Elisnor Miravend
+
+Il primo invece è di [Padgam](./personaggi.md#padgam) che fa Thalorin a Elisnor

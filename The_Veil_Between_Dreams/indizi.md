@@ -102,7 +102,7 @@ In questa pagina è presente una lista di nomi.
 | [Mireth Sylvane](./personaggi.md#mireth-sylvane) | Domestica   | Ha visto uomo incappucciato                       | ~~Scomparsa~~ Morta? |
 | [Jorren Vaskel](./personaggi.md#jorren-vaskel)  | Maggiordomo | Voluto a corte da persone vicino al Re            | Sospetto             |
 | [Toren Malvek](./personaggi.md#toren-malvek)   | Lampadaio   | Vende più olio di quanto la strada possa bruciare | Morto (sessione 7)   |
-| [Alaric Fenris](./personaggi.md#alaric-fenris)  | Studioso    | Conosce il simbolo ma non vuole parlarne          | Sospetto?            |
+| [Alaric Fenris](./personaggi.md#alaric-fenris)  | Studioso    | Conosce il simbolo ma non vuole parlarne          | Sospetto? (ci ha aiutati nella sessione 7) |
 
 #### Pagina 37
 
@@ -157,6 +157,11 @@ Ce l'ha mostrata [Caelan](./personaggi.md#caelan) alla [Rosa Dorata](./luoghi.md
 
 ### Simboli dei corrieri
 Sulla piega della [lettera](#lettera-al-padre) ci sono 3 simboli uno di fianco all'altro (sessione 7). I corrieri li usano come prova di essere passati dalle loro mani, tipo francobolli o timbri.
+- Alle [poste](./luoghi.md#ufficio-postale) ci hanno detto (sessione 7) di chi sono, partendo dall'ultimo:
+  - **Terzo** (mezzaluna): probabilmente [Airdil](./personaggi.md#airdil), che di solito fa Miravand → Vaeloria.
+  - **Secondo** (cerchio con stella): dovrebbe essere [Blar](./personaggi.md#blar), tratta Elsynor ↔ Miravand.
+  - **Primo** (spirale con freccia): [Padgam](./personaggi.md#padgam), tratta Thalorin → Elsynor.
+- Le tre tratte si agganciano una all'altra: Thalorin → Elsynor → Miravand → Vaeloria ([sulla mappa](./luoghi.md#luoghi)).
 - **Primo:** una spirale aperta a sinistra che finisce in una freccia verso il basso, con una stella a 8 raggi al centro.
 - **Secondo:** un cerchio con una stella a 8 raggi attaccata in alto a destra.
 - **Terzo:** una mezzaluna con un puntino sul lato vuoto.
@@ -233,13 +238,15 @@ Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato
 - Chi è il "confidente del tuo nemico" vicino al quale si nasconde l'uomo incappucciato? Chi sono "loro", già dentro la corte?
 - Perché Caelan ha fatto bloccare le sue guardie alla locanda quando abbiamo mentito sul contenuto del pacco (e perché Massimo ha provato a ucciderne una)? Cosa si aspettava di trovarci, e di chi è davvero al servizio?
 
-- Di quali corrieri sono i [3 simboli](#simboli-dei-corrieri) sulla piega, e per quali mani è passata la lettera? C'entra [Derrin Vale](./personaggi.md#derrin-vale), che era un messaggero? Sono gli stessi corrieri della [lettera del corriere](#lettera-del-corriere) dei banditi?
+- ~~Di quali corrieri sono i [3 simboli](#simboli-dei-corrieri) sulla piega?~~ → Padgam, Blar e Airdil (sessione 7). Per quali mani è passata la lettera, e in che direzione ha viaggiato (da Thalorin a Vaeloria o al contrario)? Dove è stata scritta e chi l'ha consegnata a Caelan? C'entra [Derrin Vale](./personaggi.md#derrin-vale), che era un messaggero? Sono gli stessi corrieri della [lettera del corriere](#lettera-del-corriere) dei banditi?
 
 ### L'occhio chiuso
 - Chi sono i [mascherati dell'occhio](./personaggi.md#mascherati-dellocchio)? Sono una setta legata alla profezia della [pagina strappata](#pagina-strappata) ("Beati coloro che non si svegliano")? Ci hanno attaccati perché sapevano che andavamo da Toren?
 - ~~Chi è il [morto della bottega](./personaggi.md#morto-della-bottega)? È Toren Malvek?~~ → Sì, ce l'ha confermato Caelan (sessione 7). Chi l'ha ucciso, e cos'è il marchio magico a forma di occhio, e come è morto senza segni di paura?
 - Chi c'era nel retro della bottega mentre eravamo lì? Chi l'ha messa a soqquadro, e cosa cercava?
-- Cosa ci ha detto il taverniere su Alaric Fenris? Dove lo troviamo?
+- ~~Cosa ci ha detto il taverniere su Alaric Fenris? Dove lo troviamo?~~ → Ci ha dato una direzione, e lo abbiamo trovato nella sua [casa-libreria](./luoghi.md#casa-di-alaric-fenris) (sessione 7).
+- Cosa c'è nel [tempio a sud di Caerthalis](./luoghi.md#tempio-a-sud-di-caerthalis) con il simbolo dell'occhio? È il "temp..." del rituale di pagina 39 del taccuino? Perché Alaric non ha mai visto il simbolo dell'incudine?
+- Cosa sanno i corrieri [Padgam](./personaggi.md#padgam), [Blar](./personaggi.md#blar) e [Airdil](./personaggi.md#airdil) della lettera? Tavrin può dirci qualcosa sui timbri?
 
 ### Altro
 - Perché le guardie di Ordelis sembravano riconoscere Marco?

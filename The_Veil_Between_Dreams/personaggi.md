@@ -18,7 +18,7 @@ Nel [diario](./sessioni.md) i personaggi sono spesso chiamati con il nome del gi
 
 ## PNG incontrati
 
-[Tavrin Stonebell](#tavrin-stonebell) (mercante halfling) · [Gorvin Swiftwinds](#gorvin-swiftwinds) (scomparso) · [Caelan](#caelan) (ci ha ingaggiati) · [Derrin Vale](#derrin-vale) (morto) · [Tharvian Othryndor](#tharvian-othryndor) (cancelliere, patrono di Caelan) · [Gnomi della setta](#gnomi-della-setta) (morti) · [Mostro del portale](#mostro-del-portale) (sconfitto, tornato nel portale) · [Capo dei banditi](#capo-dei-banditi) (morta) · [Capo del magazzino](#capo-del-magazzino) (fuggito) · [Attrice aratheniana](#attrice-aratheniana) (derubata dello specchio) · [Il patrono](#il-patrono) (sconosciuto) · [Principe Edrin](#principe-edrin) (addormentato) · [Uomo incappucciato](#uomo-incappucciato) (sconosciuto) · [Mireth Sylvane](#mireth-sylvane) (scomparsa, forse morta) · [Jorren Vaskel](#jorren-vaskel) (sospetto) · [Toren Malvek](#toren-malvek) (lampadaio, morto) · [Alaric Fenris](#alaric-fenris) (sospetto?) · [Mascherati dell'occhio](#mascherati-dellocchio) (2 morti, 4 fuggiti) · [Morto della bottega](#morto-della-bottega) (era Toren, morto)
+[Tavrin Stonebell](#tavrin-stonebell) (mercante halfling) · [Gorvin Swiftwinds](#gorvin-swiftwinds) (scomparso) · [Caelan](#caelan) (ci ha ingaggiati) · [Derrin Vale](#derrin-vale) (morto) · [Tharvian Othryndor](#tharvian-othryndor) (cancelliere, patrono di Caelan) · [Gnomi della setta](#gnomi-della-setta) (morti) · [Mostro del portale](#mostro-del-portale) (sconfitto, tornato nel portale) · [Capo dei banditi](#capo-dei-banditi) (morta) · [Capo del magazzino](#capo-del-magazzino) (fuggito) · [Attrice aratheniana](#attrice-aratheniana) (derubata dello specchio) · [Il patrono](#il-patrono) (sconosciuto) · [Principe Edrin](#principe-edrin) (addormentato) · [Uomo incappucciato](#uomo-incappucciato) (sconosciuto) · [Mireth Sylvane](#mireth-sylvane) (scomparsa, forse morta) · [Jorren Vaskel](#jorren-vaskel) (sospetto) · [Toren Malvek](#toren-malvek) (lampadaio, morto) · [Alaric Fenris](#alaric-fenris) (studioso, ci ha aiutati) · [Mascherati dell'occhio](#mascherati-dellocchio) (2 morti, 4 fuggiti) · [Morto della bottega](#morto-della-bottega) (era Toren, morto) · [Padgam](#padgam) · [Blar](#blar) · [Airdil](#airdil) (corrieri)
 
 ### Tavrin Stonebell
 Mercante halfling assalito dai banditi sulla strada per [Ordelis](./luoghi.md#ordelis); lo abbiamo salvato e ci ha invitato alla taverna [Rosa Dorata](./luoghi.md#rosa-dorata), dove lo abbiamo ritrovato nella sessione 3.
@@ -102,9 +102,19 @@ Lampadaio, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) 
 ### Alaric Fenris
 Studioso, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Conosce il simbolo ma non vuole parlarne. Stato: "Sospetto?".
 - Marco ha chiesto di lui al taverniere della [Rosa Dorata](./luoghi.md#rosa-dorata) (sessione 6).
+- Nella sessione 7 lo abbiamo trovato nella sua [casa-libreria](./luoghi.md#casa-di-alaric-fenris): un nano che leggeva su un leggio, in una stanza piena di scaffali con libri e pergamene. Dopo averlo convinto ci ha aiutati: ha visto il simbolo dell'occhio in un [tempio a sud di Caerthalis](./luoghi.md#tempio-a-sud-di-caerthalis). Il simbolo dell'incudine invece non l'ha mai visto.
 
 ### Mascherati dell'occhio
 Persone mascherate con un occhio segnato sui vestiti, che ci hanno assaliti a [Ordelis](./luoghi.md#ordelis) mentre andavamo da [Toren Malvek](#toren-malvek) (sessione 6). Ne abbiamo uccisi un paio, gli altri 4 sono scappati. Sui cadaveri c'erano gli stessi pendenti con l'occhio del [ciondolo](./indizi.md#ciondolo-con-locchio-chiuso) di Derrin.
 
 ### Morto della bottega
 Una persona seduta per terra in un angolo buio della [bottega di Toren Malvek](./luoghi.md#bottega-di-toren-malvek) (sessione 6). Niente battito né respiro, occhi spalancati ma senza un'aria spaventata. Sul petto un marchio a forma di occhio, che non sembra una bruciatura ma qualcosa di magico. Caelan ci ha confermato nella sessione 7 che era [Toren Malvek](#toren-malvek).
+
+### Padgam
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è il **primo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Thalorin a Elsynor (nei nostri appunti "Elisnor") (sessione 7).
+
+### Blar
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo dovrebbe essere il **secondo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta tra Elsynor ("Elisnor") e Miravand ("Miravend") (sessione 7).
+
+### Airdil
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è probabilmente il **terzo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Miravand ("Miravend") a Vaeloria (sessione 7).
