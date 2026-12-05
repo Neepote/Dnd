@@ -59,6 +59,8 @@ Compare sul registro dei carichi, sulla lettera del corriere, sul registro dei p
 Secondo [Caelan](./personaggi.md#caelan), [Tharvian Othryndor](./personaggi.md#tharvian-othryndor) potrebbe dirci qualcosa di più (sessione 3).
 
 ## Sacca della torre
+_Nella sessione 7 Caelan ci ha riconsegnato il pacco come indizio, insieme alla [lettera al "Padre"](#lettera-al-padre)._
+
 Al secondo piano della [torre a sud-ovest di Ithravos](./luoghi.md#torre-a-sud-ovest-di-ithravos), l'ultimo bandito l'ha lanciata in un fuocherello prima di morire; Marco l'ha recuperata un po' bruciacchiata e l'ha aperta subito (sessione 5). Crediamo che sia la sacca sigillata di [Derrin Vale](./personaggi.md#derrin-vale), quella che non andava aperta. Conteneva:
 
 ### Scheggia color madreperla
@@ -99,7 +101,7 @@ In questa pagina è presente una lista di nomi.
 | -------------- | ----------- | ------------------------------------------------- | -------------------- |
 | [Mireth Sylvane](./personaggi.md#mireth-sylvane) | Domestica   | Ha visto uomo incappucciato                       | ~~Scomparsa~~ Morta? |
 | [Jorren Vaskel](./personaggi.md#jorren-vaskel)  | Maggiordomo | Voluto a corte da persone vicino al Re            | Sospetto             |
-| [Toren Malvek](./personaggi.md#toren-malvek)   | Lampadaio   | Vende più olio di quanto la strada possa bruciare | -                    |
+| [Toren Malvek](./personaggi.md#toren-malvek)   | Lampadaio   | Vende più olio di quanto la strada possa bruciare | Morto (sessione 7)   |
 | [Alaric Fenris](./personaggi.md#alaric-fenris)  | Studioso    | Conosce il simbolo ma non vuole parlarne          | Sospetto?            |
 
 #### Pagina 37
@@ -136,6 +138,32 @@ Per metà bruciata.
 *Edrin è nel...*
 
 *Se funzionerà lo raggiung...*
+
+## Lettera al "Padre"
+Ce l'ha mostrata [Caelan](./personaggi.md#caelan) alla [Rosa Dorata](./luoghi.md#rosa-dorata): vuole che troviamo il mittente suo e del pacco (sessione 7). Il testo:
+
+> *Padre,*\
+> *So cosa penserai. Penserai che sia il dolore che offusca la mia mente ma sono stato dove i registri sono scarni e ho trovato le cuciture.*\
+> *Il trattato non fu firmato su terra neutrale. L'uomo incappucciato era lì.*\
+> *E' ancora qui, da qualche parte, in una stanza calda, sorridente, vicino al tuo amico, confidente del tuo nemico.*\
+> *Ho intenzione di riportarlo indietro non il principe. Il mio amico.*\
+> *Non ho mai voluto una corona; ho sempre e solo voluto che aprisse gli occhi.*\
+> *Non venirmi dietro. Loro sono già dentro la corte, e ogni porta che apri, la attraversano.*
+>
+> *firmato Tuo figlio che non avrebbe dovuto mai essere tuo figlio*
+
+- Cita l'[uomo incappucciato](./personaggi.md#uomo-incappucciato) e il trattato di pace, come il [taccuino](#taccuino) (pagina 37: "Il luogo del trattato di pace non era casuale").
+- Sulla piega della lettera ci sono 3 [simboli dei corrieri](#simboli-dei-corrieri) uno di fianco all'altro.
+
+### Simboli dei corrieri
+Sulla piega della [lettera](#lettera-al-padre) ci sono 3 simboli uno di fianco all'altro (sessione 7). I corrieri li usano come prova di essere passati dalle loro mani, tipo francobolli o timbri.
+- **Primo:** una spirale aperta a sinistra che finisce in una freccia verso il basso, con una stella a 8 raggi al centro.
+- **Secondo:** un cerchio con una stella a 8 raggi attaccata in alto a destra.
+- **Terzo:** una mezzaluna con un puntino sul lato vuoto.
+
+![simbolo1](./immagini/simbolo_corriere_1.jpeg)
+![simbolo2](./immagini/simbolo_corriere_2.jpeg)
+![simbolo3](./immagini/simbolo_corriere_3.jpeg)
 
 ## Ciondolo con l'occhio chiuso
 In mano al cadavere di [Derrin Vale](./personaggi.md#derrin-vale), con la catenina spezzata (sessione 6). Il simbolo è un occhio chiuso, come il [ricalco](#ricalco-di-un-occhio-chiuso).
@@ -198,9 +226,18 @@ Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato
 - ~~La torre a nord-est di Ordelis e quella a sud-ovest di Ithravos sono la stessa torre?~~ → No: Derrin partiva da quella a sud-ovest di Ithravos ed era diretto a quella a nord di Ordelis.
 - La strada tra le due torri passa vicino alla [grotta dei banditi](./luoghi.md#grotta-dei-banditi) (a sud-ovest di Ithravos, a nord-est di Ordelis): c'entrano i banditi con la sparizione di Derrin?
 
+### La lettera al "Padre"
+- Chi ha scritto la [lettera](#lettera-al-padre), e chi è il "Padre" a cui è indirizzata? È la stessa persona che ha spedito il pacco di [Derrin](./personaggi.md#derrin-vale)? Perché Caelan l'ha tra le mani?
+- Perché "il trattato non fu firmato su terra neutrale"? Cosa c'è di speciale nel luogo dove è nata [Ordelis](./luoghi.md#ordelis)?
+- Chi è "il mio amico" che l'autore vuole riportare indietro, e chi è "il principe" che non vuole riportare? Hanno a che fare con [Edrin](./personaggi.md#principe-edrin)?
+- Chi è il "confidente del tuo nemico" vicino al quale si nasconde l'uomo incappucciato? Chi sono "loro", già dentro la corte?
+- Perché Caelan ha fatto bloccare le sue guardie alla locanda quando abbiamo mentito sul contenuto del pacco (e perché Massimo ha provato a ucciderne una)? Cosa si aspettava di trovarci, e di chi è davvero al servizio?
+
+- Di quali corrieri sono i [3 simboli](#simboli-dei-corrieri) sulla piega, e per quali mani è passata la lettera? C'entra [Derrin Vale](./personaggi.md#derrin-vale), che era un messaggero? Sono gli stessi corrieri della [lettera del corriere](#lettera-del-corriere) dei banditi?
+
 ### L'occhio chiuso
 - Chi sono i [mascherati dell'occhio](./personaggi.md#mascherati-dellocchio)? Sono una setta legata alla profezia della [pagina strappata](#pagina-strappata) ("Beati coloro che non si svegliano")? Ci hanno attaccati perché sapevano che andavamo da Toren?
-- Chi è il [morto della bottega](./personaggi.md#morto-della-bottega)? È Toren Malvek? Cos'è il marchio magico a forma di occhio, e come è morto senza segni di paura?
+- ~~Chi è il [morto della bottega](./personaggi.md#morto-della-bottega)? È Toren Malvek?~~ → Sì, ce l'ha confermato Caelan (sessione 7). Chi l'ha ucciso, e cos'è il marchio magico a forma di occhio, e come è morto senza segni di paura?
 - Chi c'era nel retro della bottega mentre eravamo lì? Chi l'ha messa a soqquadro, e cosa cercava?
 - Cosa ci ha detto il taverniere su Alaric Fenris? Dove lo troviamo?
 

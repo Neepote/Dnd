@@ -11,14 +11,14 @@ Nel [diario](./sessioni.md) i personaggi sono spesso chiamati con il nome del gi
 | [Michele Foresta](./michele_foresta.md) | Lorenzo (Neepote) | Nano mago abiuratore di Cologno Monzese (Arathen), ex investigatore privato. Conosce la storia del [sonno del principe Edrin](./mondo.md#il-sonno-del-principe-edrin). Segue una pista legata a un suo vecchio caso irrisolto |
 | Lanciolo | Marco (TehMark) | Nano. Barbaro, Cammino del Gigante (Path of the Giant). Abitante dei regni. Conosce la storia del [sonno del principe Edrin](./mondo.md#il-sonno-del-principe-edrin). Ha trovato la sacca di cuoio della capobanda. Ha toccato la [scheggia](./indizi.md#scheggia-color-madreperla) a mani nude, fallendo un check: gli brucia il sedere (sessione 7) |
 | Pantheon | Giacomo (GiarickL9) | Umano, maschio. Paladino, Giuramento della Gloria (Oath of Glory, regole 2024). Ha trovato la mappa con la X rossa |
-| Piero | Massimo / Dutua (maxedo99) | Elfo. Chierico, Dominio della Tempesta (Tempest Domain). Viandante venuto dall'estero. Trovato privo di sensi in una gabbia nella [grotta dei banditi](./luoghi.md#grotta-dei-banditi), si è svegliato nella sessione 3 |
+| Piero | Massimo / Dutua (maxedo99) | Elfo. Chierico, Dominio della Tempesta (Tempest Domain). Viandante venuto dall'estero. Trovato privo di sensi in una gabbia nella [grotta dei banditi](./luoghi.md#grotta-dei-banditi), si è svegliato nella sessione 3. Nella sessione 7 ha provato a uccidere una guardia di [Caelan](#caelan) ed è stato steso privo di sensi; Caelan lo ha curato per pietà |
 | [Jimothy](#jimothy) | — (compagno) | Procione strano, ex capo di una setta di gnomi. Comunica nella lingua dei segni. Viaggia con noi dalla sessione 4 |
 
 <hr>
 
 ## PNG incontrati
 
-[Tavrin Stonebell](#tavrin-stonebell) (mercante halfling) · [Gorvin Swiftwinds](#gorvin-swiftwinds) (scomparso) · [Caelan](#caelan) (ci ha ingaggiati) · [Derrin Vale](#derrin-vale) (morto) · [Tharvian Othryndor](#tharvian-othryndor) (cancelliere, patrono di Caelan) · [Gnomi della setta](#gnomi-della-setta) (morti) · [Mostro del portale](#mostro-del-portale) (sconfitto, tornato nel portale) · [Capo dei banditi](#capo-dei-banditi) (morta) · [Capo del magazzino](#capo-del-magazzino) (fuggito) · [Attrice aratheniana](#attrice-aratheniana) (derubata dello specchio) · [Il patrono](#il-patrono) (sconosciuto) · [Principe Edrin](#principe-edrin) (addormentato) · [Uomo incappucciato](#uomo-incappucciato) (sconosciuto) · [Mireth Sylvane](#mireth-sylvane) (scomparsa, forse morta) · [Jorren Vaskel](#jorren-vaskel) (sospetto) · [Toren Malvek](#toren-malvek) (lampadaio, bottega saccheggiata) · [Alaric Fenris](#alaric-fenris) (sospetto?) · [Mascherati dell'occhio](#mascherati-dellocchio) (2 morti, 4 fuggiti) · [Morto della bottega](#morto-della-bottega) (morto)
+[Tavrin Stonebell](#tavrin-stonebell) (mercante halfling) · [Gorvin Swiftwinds](#gorvin-swiftwinds) (scomparso) · [Caelan](#caelan) (ci ha ingaggiati) · [Derrin Vale](#derrin-vale) (morto) · [Tharvian Othryndor](#tharvian-othryndor) (cancelliere, patrono di Caelan) · [Gnomi della setta](#gnomi-della-setta) (morti) · [Mostro del portale](#mostro-del-portale) (sconfitto, tornato nel portale) · [Capo dei banditi](#capo-dei-banditi) (morta) · [Capo del magazzino](#capo-del-magazzino) (fuggito) · [Attrice aratheniana](#attrice-aratheniana) (derubata dello specchio) · [Il patrono](#il-patrono) (sconosciuto) · [Principe Edrin](#principe-edrin) (addormentato) · [Uomo incappucciato](#uomo-incappucciato) (sconosciuto) · [Mireth Sylvane](#mireth-sylvane) (scomparsa, forse morta) · [Jorren Vaskel](#jorren-vaskel) (sospetto) · [Toren Malvek](#toren-malvek) (lampadaio, morto) · [Alaric Fenris](#alaric-fenris) (sospetto?) · [Mascherati dell'occhio](#mascherati-dellocchio) (2 morti, 4 fuggiti) · [Morto della bottega](#morto-della-bottega) (era Toren, morto)
 
 ### Tavrin Stonebell
 Mercante halfling assalito dai banditi sulla strada per [Ordelis](./luoghi.md#ordelis); lo abbiamo salvato e ci ha invitato alla taverna [Rosa Dorata](./luoghi.md#rosa-dorata), dove lo abbiamo ritrovato nella sessione 3.
@@ -33,7 +33,10 @@ Uno dei 5 nomi segnati come scomparsi nel [registro dei carichi](./indizi.md#reg
 Umano, sembra di famiglia nobile. Ci ha fermati alla [Rosa Dorata](./luoghi.md#rosa-dorata) nella sessione 3 e ci ha ingaggiati: dobbiamo ritrovare [Derrin Vale](#derrin-vale) e la sua sacca sigillata, destinata al suo patrono, [Tharvian Othryndor](#tharvian-othryndor). Abbiamo accettato, ma prima andiamo ai magazzini.
 - Il suo padrone è "molto potente": aprire il pacco porterà a conseguenze.
 - Ci ha indicato il suo stesso patrono, Tharvian, per saperne di più sul [sigillo](./indizi.md#sigillo-incudine-e-spada-spezzata).
-- Nella sessione 7 ci aspetta seduto a un tavolo della [Rosa Dorata](./luoghi.md#rosa-dorata), la mattina dopo il ritrovamento del cadavere di [Derrin](#derrin-vale).
+- Nella sessione 7 ci aspetta seduto a un tavolo della [Rosa Dorata](./luoghi.md#rosa-dorata), la mattina dopo il ritrovamento del cadavere di [Derrin](#derrin-vale). Abbiamo provato a mentirgli sul contenuto del pacco e lui ha ordinato alle guardie di tenerci bloccati nella locanda, senza via di uscita.
+- Una delle sue guardie è stata attaccata da Massimo, che voleva ucciderla ed è stato steso privo di sensi; Caelan lo ha poi curato per pietà (sessione 7).
+- Ci ha comunque ingaggiati per trovare il mittente del pacco e della [lettera al "Padre"](./indizi.md#lettera-al-padre) che ci ha mostrato. Vuole un SAL (stato avanzamento lavori) ogni terzo giorno della settimana (sessione 7).
+- Ci ha confermato che il cadavere trovato nella bottega dell'olio era [Toren Malvek](#toren-malvek), e ci ha riconsegnato il pacco come indizio, oltre alla lettera (sessione 7).
 
 ### Derrin Vale
 Messaggero disperso, con una sacca sigillata che contiene un carico importante per [Tharvian Othryndor](#tharvian-othryndor), il patrono di [Caelan](#caelan). Partito dalla [torre a sud-ovest di Ithravos](./luoghi.md#torre-a-sud-ovest-di-ithravos), non è mai arrivato alla [torre a nord di Ordelis](./luoghi.md#torre-a-nord-di-ordelis) (sessione 3).
@@ -83,6 +86,7 @@ Principe ereditario di Arathen. Vedi [Mondo e lore](./mondo.md#il-sonno-del-prin
 
 ### Uomo incappucciato
 Citato nel [taccuino](./indizi.md#taccuino) (sessione 5). [Mireth Sylvane](#mireth-sylvane) lo aveva visto. A pagina 40 c'è scritto *"L'uomo incappucciato è S..."*, ma il resto è bruciato.
+- Compare anche nella [lettera al "Padre"](./indizi.md#lettera-al-padre): era presente alla firma del trattato, ed è ancora in giro "in una stanza calda, sorridente" (sessione 7).
 
 ### Mireth Sylvane
 Domestica, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Aveva visto l'[uomo incappucciato](#uomo-incappucciato). Stato: "~~Scomparsa~~ Morta?".
@@ -91,9 +95,9 @@ Domestica, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) 
 Maggiordomo, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Lo hanno voluto a corte delle persone vicine al Re. Stato: "Sospetto".
 
 ### Toren Malvek
-Lampadaio, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Vende più olio di quanto la strada possa bruciare. Nessuno stato segnato.
+Lampadaio, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Vende più olio di quanto la strada possa bruciare. Stato: morto, lo ha confermato [Caelan](#caelan) (sessione 7).
 - Secondo il taverniere della [Rosa Dorata](./luoghi.md#rosa-dorata) ha un negozio in città: ci ha dato le indicazioni (sessione 6).
-- La sua [bottega](./luoghi.md#bottega-di-toren-malvek) era aperta e a soqquadro, con un [uomo morto](#morto-della-bottega) in un angolo. Abbiamo preso il [registro del negozio](./indizi.md#registro-della-bottega) (sessione 6).
+- La sua [bottega](./luoghi.md#bottega-di-toren-malvek) era aperta e a soqquadro, con un [uomo morto](#morto-della-bottega) in un angolo, che era proprio lui. Abbiamo preso il [registro del negozio](./indizi.md#registro-della-bottega) (sessione 6).
 
 ### Alaric Fenris
 Studioso, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (sessione 5). Conosce il simbolo ma non vuole parlarne. Stato: "Sospetto?".
@@ -103,4 +107,4 @@ Studioso, nella lista di nomi a pagina 35 del [taccuino](./indizi.md#taccuino) (
 Persone mascherate con un occhio segnato sui vestiti, che ci hanno assaliti a [Ordelis](./luoghi.md#ordelis) mentre andavamo da [Toren Malvek](#toren-malvek) (sessione 6). Ne abbiamo uccisi un paio, gli altri 4 sono scappati. Sui cadaveri c'erano gli stessi pendenti con l'occhio del [ciondolo](./indizi.md#ciondolo-con-locchio-chiuso) di Derrin.
 
 ### Morto della bottega
-Una persona seduta per terra in un angolo buio della [bottega di Toren Malvek](./luoghi.md#bottega-di-toren-malvek) (sessione 6). Niente battito né respiro, occhi spalancati ma senza un'aria spaventata. Sul petto un marchio a forma di occhio, che non sembra una bruciatura ma qualcosa di magico. Non sappiamo chi sia.
+Una persona seduta per terra in un angolo buio della [bottega di Toren Malvek](./luoghi.md#bottega-di-toren-malvek) (sessione 6). Niente battito né respiro, occhi spalancati ma senza un'aria spaventata. Sul petto un marchio a forma di occhio, che non sembra una bruciatura ma qualcosa di magico. Caelan ci ha confermato nella sessione 7 che era [Toren Malvek](#toren-malvek).

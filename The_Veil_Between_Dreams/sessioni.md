@@ -311,10 +311,46 @@ Troviamo una lista di vendite, per alcune vendite di olio c'è un solo acquirent
 
 ## Sessione 7 — 05/12/2026
 
-> **In breve:** il mattino dopo Marco ha un fastidio al sedere, forse per aver toccato la scheggia; alla taverna ci aspetta Caelan, seduto al tavolo.
+> **In breve:** il mattino dopo Marco ha un fastidio al sedere, forse per aver toccato la scheggia; alla taverna ci aspetta Caelan. Mentiamo sul contenuto del pacco e lui ci fa bloccare dalle guardie, ma ci ingaggia comunque per trovare il mittente del pacco e di una lettera a un "Padre", che parla dell'uomo incappucciato e del trattato. Massimo prova a uccidere una guardia e viene steso; dopo la scena con Giacomo, Caelan lo cura per pietà.
 
 ### Sabato 05/12/2026 22:17
 
 Ci svegliamo la mattina dopo, a Marco brucia un po' culo, probabilmente perché ha preso in mano [quella pietra strana](./indizi.md#scheggia-color-madreperla), ha fallito un check e nel momento non è successo nulla. (L'ipotesi più accreditata è che Marco la notte si infila nel retto la pietra perché ammaliato dalla sua texture, Marco chiama questa cosa "il demone interiore")
 
 Alla [taverna](./luoghi.md#rosa-dorata) ci aspetta [Caelan](./personaggi.md#caelan), seduto al tavolo
+
+### Sabato 05/12/2026 23:07
+
+Abbiamo provato a mentire di avere il contenuto del pacco ma [Caelan](./personaggi.md#caelan) ha dato ordine alle sue guardie di tenerci bloccati alla locanda senza via di uscita.
+
+Nonostante ciò decide comunque di arruolarci per trovare il mittente del pacco che abbiamo trovato e di una [lettera](./indizi.md#lettera-al-padre) che ci mostra.
+
+Vuole fare un SAL ogni terzo giorno della settimana
+
+La lettera che ci consegna dice:
+
+    Padre,
+    So cosa penserai. Penserai che sia il dolore che offusca la mia mente ma sono stato dove i registri sono scarni e ho trovato le cuciture.
+    Il trattato non fu firmato su terra neutrale. L'uomo incappucciato era lì.
+    E' ancora qui, da qualche parte, in una stanza calda, sorridente, vicino al tuo amico, confidente del tuo nemico.
+    Ho intenzione di riportarlo indietro non il principe. Il mio amico.
+    Non ho mai voluto una corona; ho sempre e solo voluto che aprisse gli occhi.
+    Non venirmi dietro. Loro sono già dentro la corte, e ogni porta che apri, la attraversano.
+
+    firmato Tuo figlio che non avrebbe dovuto mai essere tuo figlio 
+
+Dove c'è la piega della lettera ci sono 3 simboli uno di fianco all'altro
+![simbolo1](./immagini/simbolo_corriere_1.jpeg)
+![simbolo2](./immagini/simbolo_corriere_2.jpeg)
+![simbolo3](./immagini/simbolo_corriere_3.jpeg)
+
+Questi [simboli](./indizi.md#simboli-dei-corrieri) vengono  usati dai corrieri come prova che sono passati dalle loro mani, tipo francobolli o timbri.
+
+Giacomo decide di fare un esame della prostata a Massimo che era stato steso a terra privo di sensi perché ha provato ad uccidere una delle guardie di [Caelan](./personaggi.md#caelan).
+Giacomo sbaglia a dosare la forza e infila tutto il pugno nel retto di Massimo, fino al polso.
+
+Giacomo effettua un esame approfondito, girando la mano e muovendo le dita per sentire la texture dei tessuti.
+
+La diagnosi finale di Giacomo è un tumore maligno e terminale alle ovaie.
+
+Caelan guarda la scena inorridito e decide di curare Massimo per pietà.
