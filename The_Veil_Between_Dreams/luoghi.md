@@ -27,6 +27,7 @@ La città di mezzo tra i due regni, sulle rive del Kaldoria, la nostra destinazi
 #### Rosa Dorata
 Taverna di Ordelis. Tavrin ci aveva invitato qui e qui lo abbiamo ritrovato nella sessione 3; qui abbiamo incontrato anche [Caelan](./personaggi.md#caelan).
 - Ci siamo tornati nella sessione 6: il taverniere ci ha indicato il negozio di [Toren Malvek](./personaggi.md#toren-malvek). Dopo la bottega siamo tornati qui per leggere il registro al sicuro.
+- Abbiamo dormito qui, e la mattina dopo ci aspettava [Caelan](./personaggi.md#caelan) seduto a un tavolo (sessione 7).
 
 #### Magazzino sud-est
 Destinazione indicata nella [lettera del corriere](./indizi.md#lettera-del-corriere) trovata nella sacca della capobanda, per il prossimo carico n 1473.

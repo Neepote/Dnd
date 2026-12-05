@@ -8,6 +8,7 @@
 - [Sessione 4 — 02/11/2026](#sessione-4--02112026)
 - [Sessione 5 — 07/11/2026](#sessione-5--07112026)
 - [Sessione 6 — 21/11/2026](#sessione-6--21112026)
+- [Sessione 7 — 05/12/2026](#sessione-7--05122026)
 
 <hr>
 
@@ -305,3 +306,15 @@ Il registro lo leggeremo prima di andare a dormire.
 Decidiamo per sicurezza di tornare alla taverna, così vediamo tutti insieme quello che c'è nel registro.
 
 Troviamo una lista di vendite, per alcune vendite di olio c'è un solo acquirente, dove si consegnava sempre allo stesso edificio
+
+<hr>
+
+## Sessione 7 — 05/12/2026
+
+> **In breve:** il mattino dopo Marco ha un fastidio al sedere, forse per aver toccato la scheggia; alla taverna ci aspetta Caelan, seduto al tavolo.
+
+### Sabato 05/12/2026 22:17
+
+Ci svegliamo la mattina dopo, a Marco brucia un po' culo, probabilmente perché ha preso in mano [quella pietra strana](./indizi.md#scheggia-color-madreperla), ha fallito un check e nel momento non è successo nulla. (L'ipotesi più accreditata è che Marco la notte si infila nel retto la pietra perché ammaliato dalla sua texture, Marco chiama questa cosa "il demone interiore")
+
+Alla [taverna](./luoghi.md#rosa-dorata) ci aspetta [Caelan](./personaggi.md#caelan), seduto al tavolo

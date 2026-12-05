@@ -63,6 +63,7 @@ Al secondo piano della [torre a sud-ovest di Ithravos](./luoghi.md#torre-a-sud-o
 
 ### Scheggia color madreperla
 Avvolta in un pezzo di stoffa. Una scheggia di qualcosa a metà tra pietra e vetro, color madreperla, piuttosto pesante per quanto è piccola.
+- Marco l'ha presa in mano per togliere la stoffa (sessione 5). La mattina dopo la sessione 6 gli bruciava il sedere e, per l'ipotesi più accreditata, è colpa della pietra: aveva fallito un check, ma sul momento non era successo nulla (sessione 7).
 
 ### Ricalco di un occhio chiuso
 Il foglio più sottile: il ricalco a carboncino di un occhio chiuso. Anche a pagina 37 del [taccuino](#taccuino) c'è lo schizzo di un occhio.
@@ -180,7 +181,7 @@ Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato
 ### La sacca della torre e il taccuino
 - La [sacca della torre](#sacca-della-torre) è davvero quella di [Derrin Vale](./personaggi.md#derrin-vale)? Perché era destinata a [Tharvian Othryndor](./personaggi.md#tharvian-othryndor), e cosa succederà ora che l'abbiamo aperta?
 - Chi ha scritto il [taccuino](#taccuino)? Il paziente delle somministrazioni è il [principe Edrin](./mondo.md#il-sonno-del-principe-edrin)?
-- Cos'è la [scheggia color madreperla](#scheggia-color-madreperla), e perché è così pesante?
+- Cos'è la [scheggia color madreperla](#scheggia-color-madreperla), e perché è così pesante? Cos'è il check fallito da Marco quando l'ha toccata, e perché gli brucia il giorno dopo?
 - L'occhio chiuso del [ricalco](#ricalco-di-un-occhio-chiuso) e quello di pagina 37 sono "il simbolo" che Alaric Fenris conosce ma non vuole spiegare? Da dove è stato ricalcato?
 - Da dove viene la [pagina strappata](#pagina-strappata)? Il "sangue incoronato" che dorme sotto la montagna è Edrin? Cos'è "l'ultima porta", e chi è "il dormiente" che risorgerà?
 - "Il luogo del trattato di pace non era casuale": cosa c'è di speciale a [Ordelis](./luoghi.md#ordelis) e sulle rive del Kaldoria? Cosa c'entrano il "legame di sangue" e il "sogno"?
