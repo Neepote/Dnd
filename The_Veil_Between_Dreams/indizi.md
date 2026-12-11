@@ -80,6 +80,8 @@ Il foglio più spesso, strappato da qualche altro posto:
 > *Il dormiente risorgerà*\
 > *Beati coloro che non si svegliano*
 
+Combacia con lo strappo del [libro di canti religiosi](#libro-di-canti-religiosi) trovato nella [casa delle consegne](./luoghi.md#casa-delle-consegne) (sessione 8).
+
 ### Taccuino
 Rovinato e strappato in più punti, quindi non tutto si legge bene. La pagina 21 è divisa a metà tra le prime due sezioni.
 
@@ -178,7 +180,20 @@ In mano al cadavere di [Derrin Vale](./personaggi.md#derrin-vale), con la cateni
 ## Registro della bottega
 Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato da Marco su un tavolo della [bottega](./luoghi.md#bottega-di-toren-malvek) e letto alla [Rosa Dorata](./luoghi.md#rosa-dorata) (sessione 6).
 - È una lista di vendite.
-- Per alcune vendite di olio c'è un solo acquirente, e la consegna era sempre allo stesso edificio.
+- Per alcune vendite di olio c'è un solo acquirente, e la consegna era sempre allo stesso edificio: la [casa delle consegne](./luoghi.md#casa-delle-consegne), vicino al fiume a sud-ovest di Ordelis (sessione 8).
+
+## Casa delle consegne
+Trovati nella [casa delle consegne](./luoghi.md#casa-delle-consegne) (sessione 8).
+
+### Pietra sul piedistallo
+Al centro della stanza, su un piedistallo di pietra. Quasi identica alla [scheggia color madreperla](#scheggia-color-madreperla) trovata nel pacco che [Caelan](./personaggi.md#caelan) ci ha fatto cercare.
+- Quando Marco l'ha presa, si è materializzata una sfera di luce che ha inglobato tutta la casa; arrivata ai bordi, la sfera è diventata solida come un campo di forza. La pietra ha cominciato a sbriciolarsi e la polvere si è ricomposta in un costrutto (sessione 8, appunti interrotti lì).
+
+### Foglio con l'occhio rosso
+Su uno dei tavoli: un foglio con un occhio disegnato in rosso e nient'altro.
+
+### Libro di canti religiosi
+Un libro abbastanza grande su una libreria, con una pagina strappata: la [pagina strappata](#pagina-strappata) che avevamo trovato combacia con lo strappo. I canti sono simili a quelli della pagina ma non c'è niente di riconducibile a qualcosa di specifico: sembra che l'unica cosa utile sia proprio la pagina strappata.
 
 <hr>
 
@@ -220,7 +235,7 @@ Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato
 - "Il luogo del trattato di pace non era casuale": cosa c'è di speciale a [Ordelis](./luoghi.md#ordelis) e sulle rive del Kaldoria? Cosa c'entrano il "legame di sangue" e il "sogno"?
 - Il rituale di pagina 39 (patto, tempio, sangue, "Dorm...") è quello che ha fatto addormentare Edrin, o quello che l'autore voleva fare per raggiungerlo ("Se funzionerà lo raggiung...")?
 - Chi è l'uomo incappucciato "S..."? Che fine ha fatto Mireth Sylvane, che lo aveva visto?
-- Chi sono Jorren Vaskel, Toren Malvek e Alaric Fenris? Perché Toren Malvek vende così tanto olio? → Dal [registro della bottega](#registro-della-bottega): un solo acquirente per alcune vendite di olio, consegnate sempre allo stesso edificio. Chi è l'acquirente, e cos'è quell'edificio? A cosa serve tutto quell'olio?
+- Chi sono Jorren Vaskel, Toren Malvek e Alaric Fenris? Perché Toren Malvek vende così tanto olio? → Dal [registro della bottega](#registro-della-bottega): un solo acquirente per alcune vendite di olio, consegnate sempre allo stesso edificio. Chi è l'acquirente, e cos'è quell'edificio? A cosa serve tutto quell'olio? → L'edificio è la [casa delle consegne](./luoghi.md#casa-delle-consegne) (sessione 8); restano da capire chi sia l'acquirente e a cosa serva l'olio.
 - C'entra il "velo" della profezia con il nome della campagna?
 
 ### Derrin Vale
@@ -247,6 +262,10 @@ Il registro del negozio di [Toren Malvek](./personaggi.md#toren-malvek), trovato
 - ~~Cosa ci ha detto il taverniere su Alaric Fenris? Dove lo troviamo?~~ → Ci ha dato una direzione, e lo abbiamo trovato nella sua [casa-libreria](./luoghi.md#casa-di-alaric-fenris) (sessione 7).
 - Cosa c'è nel [tempio a sud di Caerthalis](./luoghi.md#tempio-a-sud-di-caerthalis) con il simbolo dell'occhio? È il "temp..." del rituale di pagina 39 del taccuino? Perché Alaric non ha mai visto il simbolo dell'incudine?
 - Cosa sanno i corrieri [Padgam](./personaggi.md#padgam), [Blar](./personaggi.md#blar) e [Airdil](./personaggi.md#airdil) della lettera? Tavrin può dirci qualcosa sui timbri?
+- Chi ha lasciato le impronte (più leggere e più pesanti) alla [casa delle consegne](./luoghi.md#casa-delle-consegne), e dove sono andati? Cosa c'era di così importante da sbarrare la casa, e chi ha messo le assi nuove?
+- Perché nella casa c'è una [pietra quasi identica alla scheggia](#pietra-sul-piedistallo) di Marco? Cos'è, e a cosa serviva il piedistallo? Chi ha messo l'occhio rosso sul tavolo: c'entrano i [mascherati dell'occhio](./personaggi.md#mascherati-dellocchio)?
+- Cos'è il costrutto nato dalla polvere della [pietra](#pietra-sul-piedistallo), e cosa fa? Perché la sfera di luce ha chiuso la casa come un campo di forza, e come se ne esce?
+- A cosa serve la [pagina strappata](#pagina-strappata) ora che sappiamo che viene da un libro di canti religiosi? Chi usa quel libro?
 
 ### Altro
 - Perché le guardie di Ordelis sembravano riconoscere Marco?

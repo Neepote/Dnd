@@ -9,6 +9,7 @@
 - [Sessione 5 — 07/11/2026](#sessione-5--07112026)
 - [Sessione 6 — 21/11/2026](#sessione-6--21112026)
 - [Sessione 7 — 05/12/2026](#sessione-7--05122026)
+- [Sessione 8 — 11/12/2026](#sessione-8--11122026)
 
 <hr>
 
@@ -376,3 +377,49 @@ Alle poste ci dicono che probabilmente il terzo [sigillo](./indizi.md#simboli-de
 Il secondo dovrebbe essere di [Blar](./personaggi.md#blar), che fa la tratta [Elsynor](./luoghi.md#elsynor) [Miravand](./luoghi.md#miravand)
 
 Il primo invece è di [Padgam](./personaggi.md#padgam) che fa [Thalorin](./luoghi.md#thalorin) a [Elsynor](./luoghi.md#elsynor)
+
+<hr>
+
+## Sessione 8 — 11/12/2026
+
+> **In breve:** Lorenzo ha una visione di Bhall, il dio del ballo, che balla e basta. Dal registro delle vendite dell'olio di Toren troviamo l'indirizzo delle consegne: una casa di legno sul fiume a sud-ovest di Ordelis, sbarrata con assi nuove e con tante impronte. Dentro, una pietra identica alla scheggia su un piedistallo, un foglio con un occhio rosso e un libro di canti religiosi da cui è stata strappata la nostra pagina. Quando Marco prende la pietra, una sfera di luce ingloba la casa e diventa un campo di forza, mentre la pietra si sbriciola e la polvere forma un costrutto.
+
+### Venerdì 11/12/2026 23:10
+
+Ho un mancamento e ho una visione, Bhall il dio del ballo si presenta a me, non dice nulla, fa solo dei passi di break dance e come finisce mi riprendo. Non ho imparato nulla da questo
+
+### Venerdì 11/12/2026 23:27
+
+Rileggendo il [registro delle vendite](./indizi.md#registro-della-bottega) del negozio di olio, cerchiamo l'indirizzo delle consegne.
+Si trova vicino il fiume a sud-ovest di [Ordelis](./luoghi.md#ordelis)
+
+Ci dirigiamo verso il fiume a sud per poi proseguire verso est a cercare questo luogo.
+
+Raggiungiamo una [casa di legno](./luoghi.md#casa-delle-consegne), sembra essere l'unica struttura abbastanza grande da poter contenere qualcosa, a differenza delle capanne dei pescatori che sono lungo il fiume.
+
+È un edificio basso, a solo un piano, con porte e finestre sbarrate ma con delle assi di legno che sembrano più nuove rispetto al legno usato per la casa.
+
+Noto che ci sono parecchie impronte, non troppo fresche ma comunque percettibili nella fanghiglia. Probabilmente saranno di un paio di giorni. 
+Le impronte si distinguono tra più leggere e più pesanti, che vanno dalla sponda del fiume all'ingresso della casa.
+
+Giacomo decide di tirare un cazzotto alle tavole che sbarrano la porta, gli entra una spina su una nocca e poco manca che si metta a piangere.
+Con un po' di tempo riusciamo a togliere le assi e ad entrare nella casa.
+
+Vediamo una stanza a soqquadro, al centro c'è un piedistallo di pietra con sopra qualcosa.
+Ci sono delle librerie con ancora qualche libro all'interno, in particolare un libro abbastanza grande.
+In uno dei tavoli si nota un foglio con qualcosa di segnato in rosso.
+
+Marco è convinto che una scrivania sia un passaggio segreto e la sposta più volte per cercare una botola.
+
+Avvicinandosi al centro della stanza si nota meglio l'oggetto nel piedistallo, è una [pietra](./indizi.md#pietra-sul-piedistallo) quasi identica a quella che avevamo trovato nel pacco che [Caelan](./personaggi.md#caelan) ci aveva chiesto di trovare (la [scheggia](./indizi.md#scheggia-color-madreperla)).
+Il [foglio nel tavolo](./indizi.md#foglio-con-locchio-rosso) ha un occhio disegnato in rosso e basta.
+Andando invece verso il libro notiamo che è un [libro di canti religiosi](./indizi.md#libro-di-canti-religiosi), con una pagina strappata.
+Prendendo la [pagina strappata](./indizi.md#pagina-strappata) che avevamo trovato combacia con lo strappo nel libro.
+
+Nel libro ci sono canti simili a quelli che sono scritti nella pagina strappata ma non c'è niente di riconducibile a qualcosa di specifico, sembra che la pagina strappata sia l'unica cosa utile.
+
+### Venerdì 11/12/2026 23:50
+
+Marco prende anche la [pietra](./indizi.md#pietra-sul-piedistallo) nel piedistallo. Nel momento che la tocca si materializza una sfera di luce che ingloba tutta la casa, appena raggiunge i bordi della casa, i bordi della sfera sembrano diventare solidi, come un campo di forza.
+
+La pietra inizia a sbriciolarsi, e la polvere si ricompone in un costrutto

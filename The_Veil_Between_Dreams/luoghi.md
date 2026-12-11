@@ -96,6 +96,14 @@ Visitata nella sessione 5: una torre a due piani con una porta di legno chiusa, 
 - Secondo piano: altri banditi e un fuocherello acceso. L'ultimo bandito ci ha lanciato dentro una [sacca](./indizi.md#sacca-della-torre), che Marco ha recuperato.
 - Seguendo i segni di trascinamento abbiamo trovato il cadavere di [Derrin Vale](./personaggi.md#derrin-vale) (sessione 6).
 
+### Casa delle consegne
+Casa di legno vicino al fiume a sud-ovest di [Ordelis](#ordelis), indicata dal [registro della bottega](./indizi.md#registro-della-bottega) come luogo di consegna dell'olio di [Toren Malvek](./personaggi.md#toren-malvek) (sessione 8). Ci siamo arrivati scendendo verso il fiume e proseguendo verso est: è l'unica struttura abbastanza grande, a differenza delle capanne dei pescatori lungo il fiume.
+- Edificio basso, a un piano, con porte e finestre sbarrate da assi di legno più nuove del resto della casa.
+- Nel fango tante impronte di un paio di giorni prima, più leggere e più pesanti, dalla riva all'ingresso.
+- Dentro: stanza a soqquadro con un [piedistallo con una pietra](./indizi.md#pietra-sul-piedistallo), un [libro di canti religiosi](./indizi.md#libro-di-canti-religiosi) e un [foglio con un occhio rosso](./indizi.md#foglio-con-locchio-rosso).
+- Quando Marco ha preso la pietra dal piedistallo, una sfera di luce ha inglobato la casa e i suoi bordi sono diventati un campo di forza; la polvere della pietra ha formato un costrutto (sessione 8).
+- Marco ha spostato più volte una scrivania cercando un passaggio segreto: nessuna botola trovata.
+
 ### Accampamento degli gnomi
 Uno spiazzo con delle tende nella foresta fuori Ordelis, dove ci ha portati [Jimothy](./personaggi.md#jimothy). Ci vivono 13 [gnomi](./personaggi.md#gnomi-della-setta). Qui si è svolto il rituale e si è aperto un portale dimensionale dal calderone; dopo lo scontro con il mostro gli gnomi sono morti (sessione 4). Abbiamo dormito nelle loro tende prima di ripartire (sessione 5).
 
