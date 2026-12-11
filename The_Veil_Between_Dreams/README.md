@@ -1,6 +1,6 @@
 # The Veil Between Dreams
 
-![mappa_del_mondo](./immagini/world_map.jpeg)
+<iframe src="./mappa.html" title="Mappa interattiva" width="100%" height="720" style="border:1px solid #ccc;border-radius:6px"></iframe>
 
 > Due regni, **Arathen** a nord e **Velmora** a sud, divisi dal fiume Kaldoria. Dopo 30 anni di guerra c'è una pace fragile, firmata 16 anni fa con il Trattato di Ordelis. Ognuno di noi ha un suo motivo per andare a Ordelis. → [Descrizione completa del mondo](./mondo.md#descrizione-iniziale-del-mondo)
 
