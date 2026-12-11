@@ -111,10 +111,10 @@ Persone mascherate con un occhio segnato sui vestiti, che ci hanno assaliti a [O
 Una persona seduta per terra in un angolo buio della [bottega di Toren Malvek](./luoghi.md#bottega-di-toren-malvek) (sessione 6). Niente battito né respiro, occhi spalancati ma senza un'aria spaventata. Sul petto un marchio a forma di occhio, che non sembra una bruciatura ma qualcosa di magico. Caelan ci ha confermato nella sessione 7 che era [Toren Malvek](#toren-malvek).
 
 ### Padgam
-Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è il **primo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Thalorin a Elsynor (nei nostri appunti "Elisnor") (sessione 7).
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è il **primo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Thalorin a Elsynor (sessione 7).
 
 ### Blar
-Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo dovrebbe essere il **secondo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta tra Elsynor ("Elisnor") e Miravand ("Miravend") (sessione 7).
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo dovrebbe essere il **secondo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta tra Elsynor e Miravand (sessione 7).
 
 ### Airdil
-Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è probabilmente il **terzo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Miravand ("Miravend") a Vaeloria (sessione 7).
+Corriere citato alle [poste](./luoghi.md#ufficio-postale): il suo è probabilmente il **terzo sigillo** sulla piega della [lettera al "Padre"](./indizi.md#simboli-dei-corrieri). Di solito fa la tratta da Miravand a Vaeloria (sessione 7).

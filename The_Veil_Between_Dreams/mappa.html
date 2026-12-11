@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappa interattiva - The Veil Between Dreams</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; font-family: system-ui, sans-serif; color: #222; background: #fff; }
+  #app { display: flex; height: 100%; min-height: 420px; }
+  #mapwrap { position: relative; min-width: 0; flex: 1 1 60%; overflow: hidden; background: #f4efe3; touch-action: none; cursor: grab; }
+  #mapwrap.drag { cursor: grabbing; }
+  svg { width: 100%; height: 100%; display: block; user-select: none; }
+  #side { flex: 0 0 300px; overflow-y: auto; padding: 12px 14px; border-left: 1px solid #ddd; font-size: 14px; line-height: 1.45; }
+  #side h2 { margin: 0 0 2px; font-size: 18px; }
+  #side .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 10px; color: #fff; margin-bottom: 8px; }
+  #side ul { padding-left: 18px; margin: 6px 0; }
+  #side a { color: #1a5fb4; }
+  fieldset { border: 1px solid #ddd; border-radius: 6px; margin: 0 0 12px; padding: 6px 10px; }
+  legend { font-size: 12px; color: #666; }
+  label { display: flex; align-items: center; gap: 6px; cursor: pointer; padding: 1px 0; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  #zoom { position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; gap: 4px; }
+  #zoom button { width: 32px; height: 32px; font-size: 18px; border: 1px solid #999; background: #fffc; border-radius: 6px; cursor: pointer; }
+  .marker { cursor: pointer; }
+  .marker circle, .marker rect { stroke: #fff; stroke-width: 2.5; }
+  .marker text { fill: #fff; font: bold 13px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+  .marker:hover .shape, .marker.sel .shape { stroke: #000; }
+  .marker .lbl { fill: #111; stroke: #fffe; stroke-width: 3px; paint-order: stroke; font: bold 13px system-ui, sans-serif; text-anchor: start; }
+  .route { fill: none; stroke-width: 4; }
+  .marker .rlabel { font: bold 13px system-ui, sans-serif; fill: #4b2a7a; stroke: #fff; stroke-width: 4px; paint-order: stroke; text-anchor: middle; dominant-baseline: auto; }
+  @media (max-width: 700px) {
+    #app { flex-direction: column; }
+    #mapwrap { flex: 1 1 55%; }
+    #side { flex: 1 1 45%; border-left: 0; border-top: 1px solid #ddd; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="mapwrap">
+    <svg id="svg" viewBox="0 0 1132 1600" preserveAspectRatio="xMidYMid meet">
+      <image href="immagini/world_map.jpeg" x="0" y="0" width="1132" height="1600"/>
+      <g id="g-path"></g>
+      <g id="g-routes"></g>
+      <g id="g-markers"></g>
+    </svg>
+    <div id="zoom"><button id="zin" title="Ingrandisci">+</button><button id="zout" title="Rimpicciolisci">−</button><button id="zreset" title="Ripristina">⟲</button></div>
+  </div>
+  <div id="side">
+    <fieldset>
+      <legend>Livelli</legend>
+      <label><input type="checkbox" data-layer="visited" checked><span class="dot" style="background:#b3262b"></span>Luoghi visitati</label>
+      <label><input type="checkbox" data-layer="cited" checked><span class="dot" style="background:#d9822b"></span>Citati, mai visitati</label>
+      <label><input type="checkbox" data-layer="couriers" checked><span class="dot" style="background:#6b3fa0"></span>Tratte dei corrieri (sess. 7)</label>
+      <label><input type="checkbox" data-layer="path" checked><span class="dot" style="background:#b3262b;border-radius:0;height:3px"></span>Percorso del gruppo</label>
+    </fieldset>
+    <div id="info"><em>Clicca un punto sulla mappa per vedere i dettagli. Rotella o pinch per zoomare, trascina per spostarti.</em></div>
+  </div>
+</div>
+
+<script>
+// ---- DATI -----------------------------------------------------------------
+// Coordinate in pixel sulla mappa world_map.jpeg (1132 x 1600). Posizioni approssimative.
+// Per aggiungere un luogo: una riga in PLACES. layer: visited | cited | couriers. link: [testo, url].
+const L = 'luoghi.html#', P = 'personaggi.html#', I = 'indizi.html#';
+const COL = { visited: '#b3262b', cited: '#d9822b', couriers: '#6b3fa0', derrin: '#2a62c9' };
+const PLACES = [
+  { id: 'grotta', n: '1', name: 'Grotta dei banditi', layer: 'visited', x: 484, y: 656, sess: '1-2',
+    text: 'Indicata dalla X rossa sulla mappa di Giacomo. Dentro 3 gabbie (in una c\'era Massimo) e la capa dei banditi. Ripulita.',
+    links: [['Scheda', L + 'grotta-dei-banditi']] },
+  { id: 'ordelis', n: '2', name: 'Ordelis', layer: 'visited', x: 368, y: 766, sess: '3-7',
+    text: 'La città di mezzo tra i due regni, sul Kaldoria, costruita da re Aldric dopo il Trattato. Qui: Rosa Dorata, bottega di Toren, casa di Alaric, poste (posizioni interne non note).',
+    links: [['Scheda', L + 'ordelis'], ['Rosa Dorata', L + 'rosa-dorata'], ['Bottega di Toren', L + 'bottega-di-toren-malvek'], ['Casa di Alaric', L + 'casa-di-alaric-fenris'], ['Ufficio postale', L + 'ufficio-postale']] },
+  { id: 'magazzino', n: '3', name: 'Magazzino sud-est', layer: 'visited', x: 431, y: 811, sess: '3',
+    text: 'Capannone poco fuori città con casse di armi e documenti falsificati. Qui abbiamo trovato Jimothy in una cassa.',
+    links: [['Scheda', L + 'magazzino-sud-est']] },
+  { id: 'gnomi', n: '4', name: 'Accampamento degli gnomi', layer: 'visited', x: 286, y: 850, sess: '4', uncertain: true,
+    text: 'Dove si è svolto il rituale. Posizione incerta.',
+    links: [['Scheda', L + 'accampamento-degli-gnomi']] },
+  { id: 'torre-ithravos', n: '5', name: 'Torre a sud-ovest di Ithravos', layer: 'visited', x: 420, y: 611, sess: '5',
+    text: 'Da qui partiva Derrin Vale. Banditi sui due piani e la sacca bruciacchiata; il corpo di Derrin è stato trovato seguendo i segni di trascinamento.',
+    links: [['Scheda', L + 'torre-a-sud-ovest-di-ithravos'], ['Derrin Vale', P + 'derrin-vale']] },
+  { id: 'torre-nord', n: '6', name: 'Torre a nord di Ordelis', layer: 'visited', color: 'derrin', x: 396, y: 690, sess: '3',
+    text: 'Meta di Derrin Vale, che non ci è mai arrivato. Usata spesso dai mercanti.',
+    links: [['Scheda', L + 'torre-a-nord-di-ordelis']] },
+
+  { id: 'vaeroth', n: 'A', name: 'Vaeroth', layer: 'cited', x: 600, y: 368,
+    text: 'Capitale dei nani. Possibile sede di Tharvian Othryndor.',
+    links: [['Scheda', L + 'vaeroth'], ['Tharvian', P + 'tharvian-othryndor']] },
+  { id: 'nymorill', n: 'B', name: 'Nymorill', layer: 'cited', x: 127, y: 1135,
+    text: 'Città di provenienza di Tavrin.',
+    links: [['Scheda', L + 'nymorill'], ['Tavrin', P + 'tavrin-stonebell']] },
+  { id: 'letharis', n: 'C', name: 'Letharis', layer: 'cited', x: 308, y: 1010,
+    text: 'Rotta di Tavrin (Letharis ↔ Ordelis), dal registro dei carichi.',
+    links: [['Registro dei carichi', I + 'registro-dei-carichi']] },
+  { id: 'calverin', n: 'D', name: 'Calverin', layer: 'cited', x: 772, y: 850,
+    text: 'Città di Mara Vesslyn e Maren Greengrass (rotta Calverin ↔ Ordelis).',
+    links: [['Registro dei carichi', I + 'registro-dei-carichi']] },
+  { id: 'selenvar', n: 'E', name: 'Selenvar', layer: 'cited', x: 320, y: 1270,
+    text: 'Rotta di Tharon Swiftflow (Vaeroth ↔ Selenvar), una delle poche che non passa da Ordelis.',
+    links: [['Registro dei carichi', I + 'registro-dei-carichi']] },
+  { id: 'tharaveth', n: 'F', name: 'Tharaveth', layer: 'cited', x: 72, y: 350,
+    text: 'Rotta di Eldin Stonehammer (Tharaveth ↔ Nymorill). Negli appunti compare come "Thavareth".',
+    links: [['Registro dei carichi', I + 'registro-dei-carichi']] },
+  { id: 'ithravos', n: 'G', name: 'Ithravos', layer: 'cited', x: 537, y: 550,
+    text: 'Punto di riferimento per le torri e per la grotta dei banditi.',
+    links: [['Torre a sud-ovest', L + 'torre-a-sud-ovest-di-ithravos']] },
+  { id: 'tempio', n: 'H', name: 'Tempio a sud di Caerthalis', layer: 'cited', x: 799, y: 350, uncertain: true,
+    text: 'Secondo Alaric Fenris è dove ha visto il simbolo dell\'occhio. Posizione approssimativa.',
+    links: [['Scheda', L + 'tempio-a-sud-di-caerthalis'], ['Caerthalis', L + 'caerthalis'], ['Alaric', P + 'alaric-fenris']] },
+
+  { id: 'thalorin', n: '▲', name: 'Thalorin', layer: 'couriers', x: 496, y: 858, sess: '7',
+    text: 'Città di Velmora. Punto di partenza della tratta di Padgam (Thalorin → Elsynor).',
+    links: [['Scheda', L + 'thalorin'], ['Padgam', P + 'padgam']] },
+  { id: 'elsynor', n: '▲', name: 'Elsynor', layer: 'couriers', x: 478, y: 1117, sess: '7',
+    text: 'Città di Velmora. Fine della tratta di Padgam e inizio di quella di Blar (Elsynor ↔ Miravand).',
+    links: [['Scheda', L + 'elsynor'], ['Padgam', P + 'padgam'], ['Blar', P + 'blar']] },
+  { id: 'miravand', n: '▲', name: 'Miravand', layer: 'couriers', x: 673, y: 1182, sess: '7',
+    text: 'Città di Velmora. Altro capo della tratta di Blar e inizio di quella di Airdil (Miravand → Vaeloria).',
+    links: [['Scheda', L + 'miravand'], ['Blar', P + 'blar'], ['Airdil', P + 'airdil']] },
+  { id: 'vaeloria', n: '▲', name: 'Vaeloria', layer: 'couriers', x: 712, y: 1440, sess: '7',
+    text: 'Città di Velmora. Arrivo della tratta di Airdil, ultima tappa della catena dei sigilli.',
+    links: [['Scheda', L + 'vaeloria'], ['Airdil', P + 'airdil'], ['Simboli dei corrieri', I + 'simboli-dei-corrieri']] },
+];
+const byId = Object.fromEntries(PLACES.map(p => [p.id, p]));
+// percorso del gruppo (ordine delle tappe) e percorso di Derrin
+const GROUP_PATH = ['grotta', 'ordelis', 'magazzino', 'gnomi', 'torre-ithravos'];
+const DERRIN_PATH = ['torre-ithravos', 'torre-nord'];
+const ROUTES = [
+  { from: 'thalorin', to: 'elsynor', label: '1 Padgam', lx: 440, ly: 985, who: 'Padgam', sigil: 'primo (spirale con freccia)' },
+  { from: 'elsynor', to: 'miravand', label: '2 Blar', lx: 600, ly: 1140, who: 'Blar', sigil: 'secondo (cerchio con stella)' },
+  { from: 'miravand', to: 'vaeloria', label: '3 Airdil', lx: 650, ly: 1310, who: 'Airdil', sigil: 'terzo (mezzaluna)' },
+];
+
+// ---- RENDER ---------------------------------------------------------------
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.getElementById('svg');
+const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+const gPath = document.getElementById('g-path'), gRoutes = document.getElementById('g-routes'), gMarkers = document.getElementById('g-markers');
+const info = document.getElementById('info');
+const markerEls = [];
+let selected = null;
+
+// percorsi
+const pathPts = ids => ids.map(i => byId[i].x + ',' + byId[i].y).join(' ');
+mk('polyline', { points: pathPts(GROUP_PATH), class: 'route', stroke: COL.visited, 'stroke-dasharray': '14 9', opacity: .85 }, gPath);
+mk('polyline', { points: pathPts(DERRIN_PATH), class: 'route', stroke: COL.derrin, 'stroke-dasharray': '6 6', opacity: .9 }, gPath);
+
+// tratte corrieri
+const routeEls = ROUTES.map(r => {
+  const a = byId[r.from], b = byId[r.to];
+  const g = mk('g', { class: 'marker' }, gRoutes);
+  mk('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, class: 'route', stroke: COL.couriers }, g);
+  mk('line', { x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: 'transparent', 'stroke-width': 24 }, g);
+  const t = mk('text', { class: 'rlabel' }, g); t.textContent = r.label; r.el = t;
+  g.addEventListener('click', e => { e.stopPropagation(); showRoute(r); });
+  return g;
+});
+
+// marker
+PLACES.forEach(p => {
+  const g = mk('g', { class: 'marker', 'data-layer': p.layer }, gMarkers);
+  const col = COL[p.color || p.layer];
+  const shape = p.layer === 'cited'
+    ? mk('rect', { x: -12, y: -12, width: 24, height: 24, rx: 4, fill: col, class: 'shape' }, g)
+    : p.layer === 'couriers'
+      ? mk('circle', { r: 9, fill: col, class: 'shape' }, g)
+      : mk('circle', { r: 14, fill: col, class: 'shape' }, g);
+  if (p.layer !== 'couriers') { const t = mk('text', {}, g); t.textContent = p.n; }
+  const lbl = mk('text', { x: 18, y: -14, class: 'lbl' }, g); lbl.textContent = p.name;
+  lbl.style.display = 'none';
+  g.addEventListener('mouseenter', () => lbl.style.display = '');
+  g.addEventListener('mouseleave', () => { if (selected !== p.id) lbl.style.display = 'none'; });
+  g.addEventListener('click', e => { e.stopPropagation(); show(p); });
+  markerEls.push({ p, g, lbl });
+});
+
+function show(p) {
+  selected = p.id;
+  markerEls.forEach(m => { m.g.classList.toggle('sel', m.p.id === p.id); if (m.p.id !== p.id) m.lbl.style.display = 'none'; else m.lbl.style.display = ''; });
+  const label = { visited: 'Visitato', cited: 'Citato, mai visitato', couriers: 'Tratta dei corrieri' }[p.layer];
+  const col = COL[p.color || p.layer];
+  info.innerHTML = `<h2></h2><span class="tag" style="background:${col}"></span>` +
+    (p.sess ? ` <span style="color:#666">sess. ${p.sess}</span>` : '') +
+    (p.uncertain ? ` <span style="color:#a60">· posizione incerta</span>` : '') +
+    `<p></p><ul>${p.links.map(() => '<li><a target="_top"></a></li>').join('')}</ul>`;
+  info.querySelector('h2').textContent = p.name;
+  info.querySelector('.tag').textContent = label;
+  info.querySelector('p').textContent = p.text;
+  info.querySelectorAll('a').forEach((a, i) => { a.textContent = p.links[i][0]; a.href = p.links[i][1]; });
+}
+function showRoute(r) {
+  selected = null;
+  markerEls.forEach(m => { m.g.classList.remove('sel'); m.lbl.style.display = 'none'; });
+  const a = byId[r.from].name, b = byId[r.to].name;
+  info.innerHTML = `<h2></h2><span class="tag" style="background:${COL.couriers}">Tratta dei corrieri</span><p></p><ul><li><a target="_top"></a></li><li><a target="_top"></a></li></ul>`;
+  info.querySelector('h2').textContent = `${r.who}: ${a} ${r.from === 'elsynor' ? '↔' : '→'} ${b}`;
+  info.querySelector('p').textContent = `Il suo è il sigillo ${r.sigil} sulla piega della lettera al "Padre" (sessione 7).`;
+  const as = info.querySelectorAll('a');
+  as[0].textContent = r.who; as[0].href = P + r.who.toLowerCase();
+  as[1].textContent = 'Simboli dei corrieri'; as[1].href = I + 'simboli-dei-corrieri';
+}
+svg.addEventListener('click', () => { selected = null; markerEls.forEach(m => { m.g.classList.remove('sel'); m.lbl.style.display = 'none'; }); });
+
+// livelli
+function applyLayers() {
+  const on = {};
+  document.querySelectorAll('[data-layer]').forEach(c => { if (c.type === 'checkbox') on[c.dataset.layer] = c.checked; });
+  markerEls.forEach(m => m.g.style.display = on[m.p.layer] ? '' : 'none');
+  routeEls.forEach(g => g.style.display = on.couriers ? '' : 'none');
+  gPath.style.display = on.path ? '' : 'none';
+}
+document.querySelectorAll('input[data-layer]').forEach(c => c.addEventListener('change', applyLayers));
+
+// ---- PAN / ZOOM -----------------------------------------------------------
+const W = 1132, H = 1600;
+let view = { x: 0, y: 0, w: W, h: H };
+const wrap = document.getElementById('mapwrap');
+function clamp() {
+  view.w = Math.min(Math.max(view.w, 200), W);
+  const r = wrap.getBoundingClientRect(); view.h = view.w * r.height / r.width;
+  view.x = Math.min(Math.max(view.x, Math.min(0, W - view.w)), Math.max(0, W - view.w));
+  view.y = Math.min(Math.max(view.y, Math.min(0, H - view.h)), Math.max(0, H - view.h));
+}
+function apply() {
+  clamp();
+  svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+  const r = wrap.getBoundingClientRect(), k = view.w / r.width; // unità mappa per pixel schermo
+  scaleAll(k);
+}
+function scaleAll(k) {
+  markerEls.forEach(m => m.g.setAttribute('transform', `translate(${m.p.x} ${m.p.y}) scale(${k})`));
+  ROUTES.forEach(r => r.el.setAttribute('transform', `translate(${r.lx} ${r.ly}) scale(${k})`));
+}
+function reset() {
+  const r = wrap.getBoundingClientRect();
+  view.w = Math.max(W, H * r.width / r.height); // tutta la mappa visibile
+  view.x = (W - view.w) / 2; view.y = 0; view.h = view.w * r.height / r.width;
+  svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+  scaleAll(view.w / r.width);
+}
+function zoomAt(f, cx, cy) {
+  const r = wrap.getBoundingClientRect();
+  const mx = view.x + (cx / r.width) * view.w, my = view.y + (cy / r.height) * view.h;
+  view.w /= f; clamp(); // aggiorna w e h
+  view.x = mx - (cx / r.width) * view.w; view.y = my - (cy / r.height) * view.h;
+  apply();
+}
+wrap.addEventListener('wheel', e => { e.preventDefault(); const r = wrap.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+const pts = new Map(); let moved = 0, lastDist = 0;
+wrap.addEventListener('pointerdown', e => { pts.set(e.pointerId, e); moved = 0; lastDist = 0; });
+wrap.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId)) return;
+  const prev = pts.get(e.pointerId); pts.set(e.pointerId, e);
+  const r = wrap.getBoundingClientRect();
+  if (pts.size === 1) {
+    const dx = e.clientX - prev.clientX, dy = e.clientY - prev.clientY;
+    moved += Math.abs(dx) + Math.abs(dy);
+    if (moved > 5) { wrap.classList.add('drag'); view.x -= dx * view.w / r.width; view.y -= dy * view.h / r.height; apply(); }
+  } else if (pts.size === 2) {
+    const [a, b] = [...pts.values()], d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+    if (lastDist) zoomAt(d / lastDist, (a.clientX + b.clientX) / 2 - r.left, (a.clientY + b.clientY) / 2 - r.top);
+    lastDist = d; moved = 99;
+  }
+});
+const up = e => { pts.delete(e.pointerId); lastDist = 0; wrap.classList.remove('drag'); };
+wrap.addEventListener('pointerup', up); wrap.addEventListener('pointercancel', up); wrap.addEventListener('pointerleave', up);
+// un trascinamento non deve selezionare/deselezionare i marker
+wrap.addEventListener('click', e => { if (moved > 5) e.stopPropagation(); }, true);
+const center = () => { const r = wrap.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+document.getElementById('zin').onclick = () => zoomAt(1.4, ...center());
+document.getElementById('zout').onclick = () => zoomAt(1 / 1.4, ...center());
+document.getElementById('zreset').onclick = reset;
+window.addEventListener('resize', reset);
+applyLayers(); reset();
+</script>
+</body>
+</html>

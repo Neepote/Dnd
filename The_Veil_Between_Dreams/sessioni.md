@@ -371,8 +371,8 @@ Non ha mai visto invece il simbolo con l'incudine.
 
 Torniamo alla [taverna](./luoghi.md#rosa-dorata) per chiedere informazioni riguardo a Tavrin. Ci consigliano di andare in un [ufficio postale](./luoghi.md#ufficio-postale) per parlare con un corriere
 
-Alle poste ci dicono che probabilmente il terzo [sigillo](./indizi.md#simboli-dei-corrieri) è probabilmente quello di [Airdil](./personaggi.md#airdil) che di solito fa la tratta da Miravend a Vaeloria
+Alle poste ci dicono che probabilmente il terzo [sigillo](./indizi.md#simboli-dei-corrieri) è probabilmente quello di [Airdil](./personaggi.md#airdil) che di solito fa la tratta da [Miravand](./luoghi.md#miravand) a [Vaeloria](./luoghi.md#vaeloria)
 
-Il secondo dovrebbe essere di [Blar](./personaggi.md#blar), che fa la tratta Elisnor Miravend
+Il secondo dovrebbe essere di [Blar](./personaggi.md#blar), che fa la tratta [Elsynor](./luoghi.md#elsynor) [Miravand](./luoghi.md#miravand)
 
-Il primo invece è di [Padgam](./personaggi.md#padgam) che fa Thalorin a Elisnor
+Il primo invece è di [Padgam](./personaggi.md#padgam) che fa [Thalorin](./luoghi.md#thalorin) a [Elsynor](./luoghi.md#elsynor)

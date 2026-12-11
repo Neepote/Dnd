@@ -8,6 +8,8 @@ Mappa con i luoghi visitati e il percorso fatto finora (posizioni approssimative
 
 ![mappa_punti_di_interesse](./immagini/mappa_punti_di_interesse.jpeg)
 
+<iframe src="./mappa.html" title="Mappa interattiva" width="100%" height="720" style="border:1px solid #ccc;border-radius:6px"></iframe>
+
 ## Regni
 
 ### Arathen
@@ -51,7 +53,9 @@ Il negozio del lampadaio [Toren Malvek](./personaggi.md#toren-malvek), in città
 Una casa normalissima, con una campanella alla porta come i negozi (sessione 7). Dentro, una piccola stanza con tantissimi scaffali pieni di libri e pergamene e un odore di muffa e di chiuso, come in una libreria molto vecchia. Ci abita lo studioso [Alaric Fenris](./personaggi.md#alaric-fenris). Ci siamo andati seguendo la direzione data dal locandiere della Rosa Dorata; non sappiamo con certezza se sia dentro Ordelis.
 
 #### Ufficio postale
-Ce l'hanno consigliato alla [Rosa Dorata](#rosa-dorata) per parlare con un corriere (sessione 7). Qui ci hanno detto di chi sono i tre [sigilli sulla lettera](./indizi.md#simboli-dei-corrieri): [Padgam](./personaggi.md#padgam), [Blar](./personaggi.md#blar) e [Airdil](./personaggi.md#airdil). Non sappiamo con certezza se sia dentro Ordelis.
+Ce l'hanno consigliato alla [Rosa Dorata](#rosa-dorata) per parlare con un corriere (sessione 7). Qui ci hanno detto di chi sono i tre [sigilli sulla lettera](./indizi.md#simboli-dei-corrieri): [Padgam](./personaggi.md#padgam), [Blar](./personaggi.md#blar) e [Airdil](./personaggi.md#airdil).
+- Le tratte: [Thalorin](#thalorin) → [Elsynor](#elsynor) ([Padgam](./personaggi.md#padgam)), Elsynor ↔ [Miravand](#miravand) ([Blar](./personaggi.md#blar)), Miravand → [Vaeloria](#vaeloria) ([Airdil](./personaggi.md#airdil)).
+- Non sappiamo con certezza se sia dentro Ordelis.
 
 #### Ex villa dei Casamonica
 Casa di una delle nobili aratheniane, un'[attrice di teatro in declino](./personaggi.md#attrice-aratheniana). Qui abbiamo preso lo specchio del rituale (sessione 4).
@@ -64,6 +68,18 @@ Capitale dei nani. Ci potrebbe essere [Tharvian Othryndor](./personaggi.md#tharv
 
 ### Nymorill
 Città di provenienza di [Tavrin](./personaggi.md#tavrin-stonebell).
+
+### Thalorin
+Città di Velmora, subito a sud del Kaldoria, citata alle [poste](#ufficio-postale) (sessione 7): è il punto di partenza della tratta di [Padgam](./personaggi.md#padgam), Thalorin → Elsynor. Prima tappa della catena dei [corrieri dei sigilli](./indizi.md#simboli-dei-corrieri).
+
+### Elsynor
+Città di Velmora, citata alle [poste](#ufficio-postale) (sessione 7): è dove finisce la tratta di [Padgam](./personaggi.md#padgam) e dove inizia quella di [Blar](./personaggi.md#blar) (Elsynor ↔ Miravand).
+
+### Miravand
+Città di Velmora, citata alle [poste](#ufficio-postale) (sessione 7): è l'altro capo della tratta di [Blar](./personaggi.md#blar) e il punto di partenza di quella di [Airdil](./personaggi.md#airdil), Miravand → Vaeloria.
+
+### Vaeloria
+Città (castello) di Velmora, a sud-est, citata alle [poste](#ufficio-postale) (sessione 7): è l'arrivo della tratta di [Airdil](./personaggi.md#airdil), ultima tappa della catena dei [corrieri dei sigilli](./indizi.md#simboli-dei-corrieri): Thalorin → Elsynor → Miravand → Vaeloria.
 
 ## Altri luoghi
 
